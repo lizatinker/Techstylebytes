@@ -3,11 +3,11 @@ title: The streets of Chippendale: a local's weekend walk in Sydney
 date: 2026-11-10
 category: Streets
 cover: images/spice-alley-chippendale-neon-sign.jpg
-excerpt: A local's walk through Chippendale, Sydney: Spice Alley on Kensington Street, hidden Chippendale Green, White Rabbit Gallery and The Chippo.
+excerpt: A local's walk through Chippendale, Sydney: Spice Alley on Kensington Street, hidden Chippendale Green, White Rabbit Gallery, The Chippo and Cafe Giulia.
 where: Chippendale, Sydney
 vibe: Laneways, lanterns, heritage brick and big green architecture
 go: Any weekend, and a warm evening for Spice Alley
-keywords: Chippendale Sydney, things to do in Chippendale, Spice Alley Sydney, Kensington Street Chippendale, Chippendale Green, White Rabbit Gallery, The Chippo vegan pub
+keywords: Chippendale Sydney, things to do in Chippendale, Spice Alley Sydney, Kensington Street Chippendale, Chippendale Green, White Rabbit Gallery, The Chippo vegan pub, Cafe Giulia
 ---
 This is my walk through the streets of Chippendale: the corners, laneways and places I think are worth seeing.
 
@@ -72,6 +72,16 @@ There are lots of pubs too. **The Chippo** is a vegan pub, one of the only vegan
 - **Address:** 87–91 Abercrombie St, Chippendale NSW 2008
 - **Hours:** check their website before you go
 - **Website:** [thechippohotel.com.au](https://www.thechippohotel.com.au)
+
+## Breakfast at Cafe Giulia
+
+For breakfast, my number one choice in Chippendale is **Cafe Giulia**, on the corner of Abercrombie Street. It's a real local: students and locals all go here, the staff are lovely, and every meal I've had has been perfect.
+
+Poached eggs on toast (tomato included) and a coffee come in at around $15. Grab the window seat and watch the traffic go by.
+
+![Cafe Giulia's yellow corner shopfront on Abercrombie Street, Chippendale](../../images/cafe-giulia-corner-abercrombie-meagher.jpg)
+
+Read my full review: [Cafe Giulia: my number one breakfast in Chippendale](../cafe-giulia-chippendale/)
 
 ## Keep exploring
 
