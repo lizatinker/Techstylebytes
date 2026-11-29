@@ -16,37 +16,47 @@ place_type: BarOrPub
 keywords: Frankie Cadillac, Frankie's Surry Hills, Home of the Negroni, best Negroni Sydney, Surry Hills bars, fried olives Sydney, pre-dinner drinks Surry Hills
 gallery: images/frankie-cadillac-menu.jpg | The Frankie's Home of the Negroni menu beside a red candle and a Negroni, images/frankie-cadillac-negroni.jpg | A Negroni with an orange slice and a big ice cube next to a red candle at Frankie Cadillac
 ---
-I was meeting friends for dinner at 7, and I was really early. It was after work and I wanted a snack, so I popped into Frankie's on Albion Street in Surry Hills.
+I was meeting friends for dinner at 7, and I was really early. It was after work, I wanted a snack, and I had time to kill. So I popped into Frankie's on Albion Street in Surry Hills.
 
 > A perfect Negroni and fried olives to die for. Exactly what I needed before a night out.
 
 ## A quiet start
 
-When I walked in, it was quiet, with not many people there. Meanwhile, the bar down the road was packed. You couldn't even get a table.
+When I walked in, it was quiet. Not many people. Meanwhile, the bar down the road was so packed you couldn't get a table.
 
-For some reason, Frankie's doesn't have that buzz the bars around it have. But I have to admit, I absolutely love the atmosphere here.
+For some reason, Frankie's didn't have the buzz the bars around it had. But I have to admit, I absolutely love the atmosphere here.
 
-## What I had
+## The welcome (and the menu that warned me)
 
-I love the menu. There's enough to choose from when you're going in on your own.
-
-I ordered a **Negroni**, which was absolutely perfect. This is the Home of the Negroni, after all. I added the **fried olives**, and they were to die for.
-
-That combination, as a snack before going out, was exactly what I needed.
-
-## The decor
-
-I love the decor. Moody light, red candles on dark tables, and that menu with Frankie's in burgundy script. It's a beautiful spot to sit with a drink.
-
-![A bowl of crumbed fried olives with lemon beside a Negroni and a red candle at Frankie Cadillac](../../images/frankie-cadillac-fried-olives-negroni.jpg)
-
-## The one thing that put me off
-
-When I first walked in, the staff gave me the impression I was annoying them. I walked up to the bar and asked, "Hi, are you open?" and the bartender's look made me feel very unwelcome.
+When I first walked in, the staff gave me the impression I was annoying them. I walked up to the bar and asked, "Hi, are you open?" The look I got from the bartender made me feel very unwelcome.
 
 I honestly almost turned around and walked out.
 
-They warmed up soon after, and from there it was all fine. Maybe they were just having a bad day. But first impressions tend to stick with you, and my first impression was that I wasn't welcome.
+Then I sat down and read the menu. Page one basically tells you that at Frankie's, they don't mess around. (The real wording is a bit saltier than that.) Reader, they meant it.
+
+They did warm up soon after, and from there it was all fine. Maybe it was just a bad day. But first impressions stick, and mine was that I wasn't welcome. A menu can be cheeky. A welcome shouldn't be.
+
+## What I had
+
+I love the menu. There's enough to choose from when you're on your own.
+
+I ordered a **Negroni**, and it was absolutely perfect. This is the self-declared Home of the Negroni, after all, so the bar would have to be very confident to get that wrong. It wasn't.
+
+I added the **fried olives**, and they were to die for. As a snack before going out, that combination was exactly what I needed.
+
+![A bowl of crumbed fried olives with lemon beside a Negroni and a red candle at Frankie Cadillac](../../images/frankie-cadillac-fried-olives-negroni.jpg)
+
+## Why the Negroni is that good: they make it themselves
+
+I went digging afterwards, and it explains a lot. The owner, Sam Overton, previously opened Bootleg Italian on Oxford Street, and he takes this one drink very seriously.
+
+Frankie's makes its own vermouth in-house using native Australian botanicals, and even has its own gin. There are around 16 Negroni variations, including a spicy Mexican Negroni with mezcal and a chocolate one.
+
+The bit that got me: they run a vintage Negroni program, with rare bottles of Campari dating back to 1928 sitting behind the bar. Campari from 1928, in a Negroni, in Surry Hills? That's practically an antique you can drink, and it's going on my list.
+
+## The decor
+
+I love the decor. Moody light, red candles on dark tables, and that menu with Frankie's in burgundy script. It feels like a secret, even when the welcome doesn't.
 
 ## Who it's for
 
@@ -54,7 +64,10 @@ They warmed up soon after, and from there it was all fine. Maybe they were just 
 - **Solo drinkers:** there's enough on the menu for one.
 - **Pre-dinner drinks in Surry Hills:** a drink and a snack before you head out.
 - **Anyone who loves a relaxed crowd:** the people coming in were my kind of people.
+- **People who need a warm hello:** bring your own confidence, at least for the first five minutes.
 
-I'm definitely coming back to try more of the menu.
+I'm definitely coming back to try more of the menu. The vintage Negroni is calling me.
 
 **My verdict: 8/10.** Great food, great drinks and an atmosphere I love. It loses points for a frosty first welcome. First impressions count.
+
+*Sources for the Frankie's background: [Time Out Sydney](https://www.timeout.com/sydney/bars/frankie-cadillac), [Australian Bartender](https://australianbartender.com.au/2025/11/24/a-negroni-bar-with-soul/), [Surry Hills News](https://surryhillsnews.com.au/?p=2945).*
