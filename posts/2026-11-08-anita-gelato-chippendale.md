@@ -1,7 +1,8 @@
 ---
-title: Anita Gelato: the best gelato in Sydney, dangerously close to home
+title: Anita Gelato: The Evening Detour by Central Park
 date: 2026-11-08
-category: Eat & Drink
+category: The Table
+tag: Eat & Drink
 cover: images/anita-gelato-cookieman-pavlova.jpg
 excerpt: Anita Gelato at Central Park, Chippendale is the best gelato in Sydney. My order is Cookieman and Pavlova, and it costs $8.40 for a small cup.
 venue: Anita Gelato Central Park
@@ -9,7 +10,6 @@ where: Central Park, Chippendale, Sydney
 had: Cookieman and Pavlova in a small cup
 vibe: Plenty of seating, plenty of flavours, really friendly staff
 go: When there's no queue
-rating: 9
 price: $8.40 for a small cup (two flavours) · about $28 for a take-home tub
 address: 28 Broadway, Chippendale NSW 2008
 hours: Sun–Thu 11am–11pm · Fri–Sat 11am–midnight (check their website before you go)
@@ -59,15 +59,6 @@ If you get stuck behind a tasting tour, it takes forever. So I rarely go in if t
 It's right on Central Park, and there are always plenty of places to sit. There are plenty of flavours, the staff are really friendly, and it stays open late, which is either a blessing or a problem depending on how your week's going.
 
 There's a second Anita near Carriageworks at South Eveleigh. I've tried both in the same week. For research purposes, obviously.
-
-## Who it's for
-
-- **Gelato lovers:** this is the one.
-- **Locals and students around Central Park and Broadway:** you're very lucky, and slightly doomed.
-- **Christmas hosts:** grab a tub for dessert and take the credit.
-- **Impatient people like me:** go when there's no queue, and know your order.
-
-**My verdict: 9/10.** The best gelato in Sydney, by far. It would be a perfect 10 if the sampling queues moved faster.
 
 **More from my neighbourhood:** I've mapped out my favourite corners in [The streets of Chippendale](../the-streets-of-chippendale/), from Spice Alley's lanterns to my breakfast spot at [Cafe Giulia](../cafe-giulia-chippendale/).
 

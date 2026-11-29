@@ -1,7 +1,8 @@
 ---
-title: The streets of Chippendale: a local's weekend walk in Sydney
+title: Chippendale on Foot: A Weekend Walk
 date: 2026-11-10
-category: Streets
+category: The Table
+tag: Streets
 cover: images/spice-alley-chippendale-neon-sign.jpg
 excerpt: A local's walk through Chippendale, Sydney: Spice Alley, hidden Chippendale Green, the building with mirrors, White Rabbit Gallery and my favourite locals.
 where: Chippendale, Sydney
@@ -97,7 +98,7 @@ Poached eggs on toast (tomato included) and a coffee come in at around $15. Grab
 
 ![Cafe Giulia's yellow corner shopfront on Abercrombie Street, Chippendale](../../images/cafe-giulia-corner-abercrombie-meagher.jpg)
 
-Read my full review: [Cafe Giulia: my number one breakfast in Chippendale](../cafe-giulia-chippendale/)
+Read the dispatch: [Cafe Giulia: Breakfast on the Corner of Abercrombie](../cafe-giulia-chippendale/)
 
 ## A drink at Sneaky Possum
 
@@ -105,7 +106,7 @@ Further along Abercrombie Street is **Sneaky Possum**, my local. It's a small, f
 
 ![Sneaky Possum's red shopfront on Abercrombie Street with its "$18 lunch burgs and bowls" sign out front](../../images/sneaky-possum-lunch-sign-abercrombie-street.jpg)
 
-Read my full review: [Sneaky Possum: my favourite local bar in Chippendale](../sneaky-possum-chippendale/)
+Read the dispatch: [Sneaky Possum: The Local, After Five](../sneaky-possum-chippendale/)
 
 ## More stops nearby
 
@@ -115,8 +116,6 @@ Read my full review: [Sneaky Possum: my favourite local bar in Chippendale](../s
 
 ## Keep exploring
 
-Chippendale is worth exploring. There are lots of little cafes, coffee shops, hidden bars and pubs, and I'm reviewing them one by one. This post grows every time I find a new favourite, so bookmark it and check back.
-
-**My verdict:** definitely a place to come and explore on any given weekend.
+Chippendale is worth exploring. There are lots of little cafes, coffee shops, hidden bars and pubs, and I'm writing them up one by one. This post grows every time I find a new favourite, so bookmark it and check back.
 
 *Sources for the history bits: [Wikipedia: One Central Park](https://en.wikipedia.org/wiki/One_Central_Park), [Architectural Record](https://www.architecturalrecord.com/articles/7705-one-central-park), [Concrete Playground: The Old Clare](https://concreteplayground.com/sydney/bars/the-clare-bar), [NSW Government: White Rabbit Gallery](https://www.nsw.gov.au/visiting-and-exploring-nsw/locations-and-attractions/white-rabbit-gallery), [Pubtic: The Chippo](https://pubtic.com.au/the-chippo-goes-all-vegan/), [VegKit](https://www.vegkit.com/?p=19759).*

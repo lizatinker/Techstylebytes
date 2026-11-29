@@ -1,7 +1,8 @@
 ---
 title: The Eveleigh Hotel
 date: 2026-11-05
-category: Eat & Drink
+category: The Table
+tag: Eat & Drink
 cover: images/eveleigh-dinner.jpg
 excerpt: Pub dinner at The Eveleigh. Your verdict goes here.
 venue: The Eveleigh Hotel

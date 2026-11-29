@@ -1,7 +1,8 @@
 ---
-title: Keydom, Chippendale: Sydney's keyboard heaven for collectors (and the curious)
+title: Keydom: A Wall of Keyboards in Chippendale
 date: 2026-11-08
-category: Tech
+category: The Notes
+tag: Tech
 cover: images/keydom-chippendale-keyboard-wall.jpg
 excerpt: Keydom in Chippendale, Sydney is a whole store of mechanical keyboards you can try, plus custom builds, keycaps, mice and headphones.
 venue: Keydom
@@ -61,14 +62,5 @@ It's also the most fun you can have in a shop without spending money. In theory.
 ## Coming soon: my first Keydom keyboard
 
 I've got my eye on one from the Black Friday sales. When it comes home, I'll do an unboxing, and I'll tell you honestly whether it lives up to the tapping. Watch this space.
-
-## Who it's for
-
-- **Keyboard collectors:** this is your place.
-- **Anyone building a desk setup:** keyboards, mice and headphones in one place.
-- **People who type all day:** your fingers deserve better than the keyboard that came with your laptop.
-- **The curious:** head to Chippendale and have a tap. Just one. (It's never just one.)
-
-**My verdict:** A unique store for tech lovers. If you're into keyboards, or just curious, make sure you check it out.
 
 **Make a day of it:** Keydom is a short walk from [Anita Gelato](../anita-gelato-chippendale/) and the rest of [the streets of Chippendale](../the-streets-of-chippendale/).

@@ -1,7 +1,8 @@
 ---
-title: Cafe Giulia: my number one breakfast in Chippendale
+title: Cafe Giulia: Breakfast on the Corner of Abercrombie
 date: 2026-11-29
-category: Eat & Drink
+category: The Table
+tag: Eat & Drink
 cover: images/cafe-giulia-poached-eggs-toast-coffee.jpg
 excerpt: Cafe Giulia is the locals' breakfast cafe in Chippendale, Sydney: great prices, lovely staff, a huge menu, and every meal I've had has been perfect.
 venue: Cafe Giulia
@@ -9,7 +10,6 @@ where: Chippendale, Sydney
 had: Poached eggs on toast (tomato included) and a coffee
 vibe: A long-running local, full of students and locals, red stools and a window seat
 go: Breakfast, in the window, watching the traffic go by
-rating: 10
 price: Around $15 for poached eggs on toast and a coffee
 address: 92 Abercrombie St, Chippendale NSW 2008
 hours: Roughly 6.30am–4pm weekdays, shorter hours on weekends (check before you go)
@@ -56,15 +56,6 @@ I love coming in, sitting in the window and watching the traffic go by. Abercrom
 ![Inside Cafe Giulia: a long red banquette, small metal tables and posters along the wall](../../images/cafe-giulia-red-banquette-interior.jpg)
 
 Inside, it's a long, narrow room with red stools at the counter, a red banquette along the wall, gig posters everywhere and a shelf of magazines to flick through. It's lived-in, in the best way.
-
-## Who it's for
-
-- **Breakfast lovers on a budget:** this is the one.
-- **Students:** look for the student discount on the lunch board.
-- **Window-seat people:** grab the spot at the front and settle in.
-- **Anyone tired of paying extra for tomato:** welcome home.
-
-**My verdict:** 10 out of 10. The best-value breakfast in Chippendale, and it's perfect every time.
 
 **More from my neighbourhood:** for an afternoon drink, my local is [Sneaky Possum](../sneaky-possum-chippendale/) a few doors along. And for the full walk, see [the streets of Chippendale](../the-streets-of-chippendale/).
 

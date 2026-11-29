@@ -1,7 +1,8 @@
 ---
 title: Work Smart: how I run my business from home with AI and good systems
 date: 2026-11-13
-category: Work Smart
+category: The Notes
+tag: Work Smart
 cover: images/liza-pink-blazer.jpg
 excerpt: Start here: how a Microsoft MVP runs a one-woman business from home in Sydney with AI agents, smart tools and simple systems. Honest, tested, no hype.
 keywords: work from home Sydney, run a business with AI, AI tools for small business, solo business systems, Claude AI for business, Microsoft MVP, blogging business tools

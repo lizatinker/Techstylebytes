@@ -1,7 +1,8 @@
 ---
-title: Khanom House: pastry, perfect coffee and a planning hour
+title: Khanom House: Pastry, Coffee and a Planning Hour
 date: 2026-11-08
-category: Eat & Drink
+category: The Table
+tag: Eat & Drink
 cover: images/khanom-house-ham-cheese-coffee.jpg
 excerpt: Khanom House is a little teal bakehouse in Chippendale, Sydney. A perfect coffee, a ham and cheese pastry, and an hour to plan my week.
 venue: Khanom House by The Baking Lists
@@ -9,7 +10,6 @@ where: Chippendale, Sydney
 had: Ham and cheese pastry and a coffee
 vibe: Hidden gem, very photogenic, tables out on the street
 go: When you need an hour to yourself to think
-rating: 7
 price: $17.82 for a pastry and a coffee
 address: 15 Meagher St, Chippendale NSW 2008
 hours: Mon 7.30am–2pm · Tue–Fri 7.30am–3pm · Sat–Sun 8am–4pm (check their Instagram before you go)
@@ -69,17 +69,6 @@ One of the women working there asked me where I got my diary. It's a kikki.K dia
 For someone who plans in cafés, those two things matter more than any app feature. Yes, a Microsoft MVP just recommended paper. Don't tell anyone.
 
 ![The Khanom House sign: a wooden frame on a teal wall, reading Khanom House by The Baking Lists](../../images/khanom-house-sign.jpg)
-
-## Who it's for
-
-- **Matcha lovers:** it's their speciality.
-- **Dessert people:** it's literally in the name.
-- **Planners and thinkers:** grab an outside table and take an hour for yourself.
-- **Instagrammers:** you'll fit right in.
-
-If you're after a big savoury menu, keep your expectations small. Learn from my mistakes.
-
-**My verdict: 7/10.** A hidden gem in Chippendale with a perfect coffee and a great outside table for planning your week. It loses points for the small savoury choice and a pastry that needed more flavour. Come for the coffee and the matcha, and order dessert. It's a dessert house.
 
 **More from my neighbourhood:** see [the streets of Chippendale](../the-streets-of-chippendale/), or my favourite savoury breakfast at [Cafe Giulia](../cafe-giulia-chippendale/).
 

@@ -1,15 +1,15 @@
 ---
-title: Frankie's, Surry Hills: a perfect Negroni, fried olives and a frosty welcome
+title: Frankie's, Surry Hills: A Negroni and Fried Olives
 date: 2026-11-08
-category: Bars
+category: The Table
+tag: Bars
 cover: images/frankie-cadillac-fried-olives-negroni.jpg
-excerpt: Frankie Cadillac in Surry Hills, the Home of the Negroni: a perfect Negroni and fried olives to die for. Great food and drinks, but a cold first welcome.
+excerpt: Frankie Cadillac in Surry Hills, the Home of the Negroni: a perfect Negroni, fried olives and moody candlelit tables. Sydney pre-dinner drinks at their best.
 venue: Frankie Cadillac (Frankie's, Home of the Negroni)
 where: Albion Street, Surry Hills, Sydney
 had: A Negroni and the fried olives
 vibe: Moody, candlelit, quiet early in the evening
 go: After work, for a drink and a snack before dinner
-rating: 8
 address: 87 Albion St, Surry Hills NSW 2010
 hours: Tue–Thu 5–11pm · Fri 5pm–midnight · Sat noon–midnight · Sun–Mon closed (check before you go)
 place_type: BarOrPub
@@ -58,16 +58,6 @@ The bit that got me: they run a vintage Negroni program, with rare bottles of Ca
 
 I love the decor. Moody light, red candles on dark tables, and that menu with Frankie's in burgundy script. It feels like a secret, even when the welcome doesn't.
 
-## Who it's for
-
-- **Negroni lovers:** it's the Home of the Negroni for a reason.
-- **Solo drinkers:** there's enough on the menu for one.
-- **Pre-dinner drinks in Surry Hills:** a drink and a snack before you head out.
-- **Anyone who loves a relaxed crowd:** the people coming in were my kind of people.
-- **People who need a warm hello:** bring your own confidence, at least for the first five minutes.
-
 I'm definitely coming back to try more of the menu. The vintage Negroni is calling me.
-
-**My verdict: 8/10.** Great food, great drinks and an atmosphere I love. It loses points for a frosty first welcome. First impressions count.
 
 *Sources for the Frankie's background: [Time Out Sydney](https://www.timeout.com/sydney/bars/frankie-cadillac), [Australian Bartender](https://australianbartender.com.au/2025/11/24/a-negroni-bar-with-soul/), [Surry Hills News](https://surryhillsnews.com.au/?p=2945).*

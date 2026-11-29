@@ -8,7 +8,11 @@ Preview drafts: python3 build.py --drafts
 
 Front matter keys (one per line, `key: value`):
   title, date (YYYY-MM-DD), category, cover, excerpt,
-  venue, where, had, vibe, go, rating (0-10), price, gallery (comma list), draft (true/false)
+  venue, where, had, vibe, go, price, gallery (comma list), draft (true/false)
+  category: one of the four columns (The Edit, The Table, The Studio, The Notes)
+  tag: the old category (Bars, Eat & Drink, Streets...) so the legacy /category/<tag>/ pages keep working
+  wear: the Merchandiser's Note (2-3 sentences), shown as its own box after the post
+  cover_story: true puts the post in the homepage hero (newest one wins)
   Places (shown in the "Find it" box at the bottom + Google structured data):
     address, hours, website, venue_instagram (handle, no @), place_type (Cafe, Bakery, Restaurant, BarOrPub)
   reel: the Instagram reel URL for this post (embedded on the page)
@@ -20,13 +24,22 @@ import markdown
 
 SITE = {
     "name": "Tech Style Bytes",
-    "tagline": "Tech. Style. Sydney.",
+    "tagline": "Sydney style, good rooms and the art of looking.",
     "url": "https://techstylebytes.com",
     "instagram": "tech.style.bytes",
     "author": "Liza Tinker",
-    "description": "Sydney cafes, bars, art, streets, fashion and tech, reviewed by Liza Tinker, Microsoft MVP with a fashion habit.",
+    "description": "A Sydney magazine of style, going out, art and visual culture. Edited by Liza Tinker.",
+    "shop": "https://pixelandcode.shop/",
 }
-CATEGORIES = ["Eat & Drink", "Bars", "Art", "Streets", "Fashion", "Tech", "Work Smart"]
+CATEGORIES = ["The Edit", "The Table", "The Studio", "The Notes"]
+# Old categories: their /category/<slug>/ pages keep building from each post's `tag:` so old links still land.
+LEGACY_TAGS = ["Eat & Drink", "Bars", "Art", "Streets", "Fashion", "Tech", "Work Smart"]
+COLUMN_DEKS = {
+    "The Edit": "The monthly fashion editorial. Proportion, fabric and Sydney light, styled and worn by the editor.",
+    "The Table": "Where to sit in Sydney, and what to wear when you get there. Rooms, light and the hour that suits them.",
+    "The Studio": "Paint on the palette knife, colour pinned to the wall. Notes from the easel and the limited pieces that leave it.",
+    "The Notes": "Small, well-made things for the working day. A good keyboard counts.",
+}
 ROOT = os.path.dirname(os.path.abspath(__file__))
 OUT = os.path.join(ROOT, "docs")
 DRAFTS = "--drafts" in sys.argv
@@ -91,22 +104,22 @@ def page(title, body, rel, desc=None, image=None, canonical="", og_type="website
 <header class="masthead">
   <a class="wordmark" href="{rel}">TECH <span>STYLE</span> BYTES</a>
   <p class="tagline">{esc(SITE['tagline'])}</p>
-  <nav>{nav}<a href="{rel}about/">About</a></nav>
+  <nav>{nav}<a href="{rel}about/">About</a><a href="{SITE['shop']}">Shop</a></nav>
 </header>
 <main>{body}</main>
 <footer>
   <p class="wordmark small">TECH <span>STYLE</span> BYTES</p>
-  <p>Reviews, photos and opinions by {esc(SITE['author'])}. Always honest, never sponsored unless it says so.</p>
+  <p>Words, photographs and opinions by {esc(SITE['author'])}. Never sponsored unless it says so.</p>
+  <p>The moving pictures live on Instagram. The paintings and tees live at <a href="{SITE['shop']}">Pixel and Code</a>.</p>
   <p><a href="https://instagram.com/{SITE['instagram']}">Instagram @{SITE['instagram']}</a> · © {year}</p>
 </footer>
 </body></html>"""
 
 
 def card(p, rel, big=False):
-    rating = f'<span class="score">{esc(p["rating"])}/10</span>' if p.get("rating") else ""
     draft = '<span class="draft">Sample</span>' if p["is_draft"] else ""
     return f"""<a class="card{' big' if big else ''}" href="{rel}posts/{p['slug']}/">
-  <div class="img" style="background-image:url('{rel}{esc(p.get('cover',''))}')">{rating}</div>
+  <div class="img" style="background-image:url('{rel}{esc(p.get('cover',''))}')"></div>
   <div class="txt"><span class="chip">{esc(p.get('category',''))}</span>{draft}
   <h2>{esc(p['title'])}</h2><p>{esc(p.get('excerpt',''))}</p>
   <time>{p['date'].strftime('%-d %B %Y')}</time></div></a>"""
@@ -114,13 +127,12 @@ def card(p, rel, big=False):
 
 def post_page(p):
     rel = "../../"
-    facts = [("Where", p.get("where")), ("What I had", p.get("had")), ("Vibe", p.get("vibe")),
-             ("Go when", p.get("go")), ("Price", p.get("price"))]
+    facts = [("Where", p.get("where")), ("On the table", p.get("had")), ("The room", p.get("vibe")),
+             ("Best hour", p.get("go")), ("Price", p.get("price"))]
     facts_html = "".join(f"<div><dt>{k}</dt><dd>{esc(v)}</dd></div>" for k, v in facts if v)
     verdict = ""
-    if facts_html or p.get("rating"):
-        score = f'<div class="bigscore">{esc(p["rating"])}<small>/10</small></div>' if p.get("rating") else ""
-        verdict = f'<aside class="verdict"><h3>The verdict</h3>{score}<dl>{facts_html}</dl></aside>'
+    if facts_html:
+        verdict = f'<aside class="verdict"><h3>The Details</h3><dl>{facts_html}</dl></aside>'
     gallery = "".join(f'<img src="{rel}{esc(g)}" alt="{esc(a or p["title"])}" loading="lazy">' for g, a in p["gallery"])
     gallery = f'<div class="gallery">{gallery}</div>' if gallery else ""
     draft = '<p class="draftnote">Sample layout: this post is a draft and won\'t go live until you approve it.</p>' if p["is_draft"] else ""
@@ -129,7 +141,7 @@ def post_page(p):
   <div class="posthead">{draft}<a class="chip" href="{rel}category/{slugify(p.get('category',''))}/">{esc(p.get('category',''))}</a>
   <h1>{esc(p['title'])}</h1><p class="dek">{esc(p.get('excerpt',''))}</p>
   <time>{p['date'].strftime('%-d %B %Y')}</time>{f' · <span class="venue">{esc(p["venue"])}</span>' if p.get('venue') else ''}</div>
-  <div class="postbody">{verdict}<div class="prose">{p['html']}</div></div>
+  <div class="postbody">{verdict}<div class="prose">{p['html']}{wear_note(p)}</div></div>
   {gallery}
   {reel_block(p)}
   {find_it(p)}
@@ -139,6 +151,12 @@ def post_page(p):
         head += f'<meta name="keywords" content="{esc(p["keywords"])}">'
     head += json_ld(p)
     return page(p["title"], body, rel, p.get("excerpt"), p.get("cover"), f"posts/{p['slug']}/", "article", head)
+
+
+def wear_note(p):
+    if not p.get("wear"):
+        return ""
+    return f'<aside class="findit"><h3>The Merchandiser\'s Note</h3><p>{esc(p["wear"])}</p></aside>'
 
 
 def maps_url(p):
@@ -168,7 +186,7 @@ def reel_block(p):
         return ""
     u = esc(p["reel"])
     return f'''<section class="reel"><h3>Watch the reel</h3>
-  <blockquote class="instagram-media" data-instgrm-permalink="{u}" data-instgrm-version="14"><a href="{u}">Watch this review on Instagram @{esc(SITE['instagram'])}</a></blockquote>
+  <blockquote class="instagram-media" data-instgrm-permalink="{u}" data-instgrm-version="14"><a href="{u}">Watch on Instagram @{esc(SITE['instagram'])}</a></blockquote>
   <script async src="https://www.instagram.com/embed.js"></script></section>'''
 
 
@@ -200,12 +218,8 @@ def json_ld(p):
             place["sameAs"] = same
         if p.get("website"):
             place["url"] = p["website"]
-        review = {"@type": "Review", "itemReviewed": place, "author": author, "datePublished": p["date"].isoformat(),
-                  "name": p["title"], "url": url}
-        if p.get("rating"):
-            review["reviewRating"] = {"@type": "Rating", "ratingValue": p["rating"], "bestRating": "10", "worstRating": "0"}
-        graph.append(review)
-    blob = json.dumps(graph if len(graph) > 1 else data, ensure_ascii=False).replace("</", "<\\/")
+        data["about"] = place
+    blob = json.dumps(data, ensure_ascii=False).replace("</", "<\\/")
     return f'<script type="application/ld+json">{blob}</script>'
 
 
@@ -233,19 +247,40 @@ def build():
 
     # home
     if posts:
-        lead, rest = posts[0], posts[1:]
-        grid = "".join(card(p, "") for p in rest) or '<p class="empty">More reviews landing soon.</p>'
-        home = f'<section class="lead">{card(lead, "", big=True)}</section><h2 class="section">Latest</h2><section class="grid">{grid}</section>'
+        live = [p for p in posts if not p["is_draft"]] or posts
+        covers = [p for p in live if p.get("cover_story", "").lower() == "true"]
+        lead = covers[0] if covers else live[0]
+        kicker = '<h2 class="section">Cover Story</h2>' if covers else ""
+        home = f'{kicker}<section class="lead">{card(lead, "", big=True)}</section>'
+        for c in CATEGORIES[1:]:
+            cp = [p for p in posts if p.get("category") == c and p is not lead]
+            grid = "".join(card(p, "") for p in cp[:6]) or '<p class="empty">More dispatches soon.</p>'
+            home += (f'<h2 class="section"><a href="category/{slugify(c)}/" style="text-decoration:none">{esc(c)}</a></h2>'
+                     f'<p class="dek">{esc(COLUMN_DEKS[c])}</p><section class="grid">{grid}</section>')
+        home += (f'<p class="dek" style="text-align:center;margin-top:52px">The moving pictures live on Instagram at '
+                 f'<a href="https://instagram.com/{SITE["instagram"]}">@{SITE["instagram"]}</a>. '
+                 f'The paintings and tees live at <a href="{SITE["shop"]}">Pixel and Code</a>.</p>')
     else:
-        home = '<p class="empty">First reviews landing soon.</p>'
+        home = '<p class="empty">First dispatches soon.</p>'
     write("index.html", page("", home, ""))
 
-    # categories
+    # columns (an optional columns/<slug>.md becomes the column's intro)
     for c in CATEGORIES:
         cp = [p for p in posts if p.get("category") == c]
-        grid = "".join(card(p, "../../") for p in cp) or f'<p class="empty">No {esc(c)} posts yet. Soon.</p>'
+        grid = "".join(card(p, "../../") for p in cp) or '<p class="empty">First dispatches soon.</p>'
+        intro_path = os.path.join(ROOT, "columns", slugify(c) + ".md")
+        if os.path.exists(intro_path):
+            intro = f'<div class="prose" style="max-width:760px">{markdown.markdown(open(intro_path, encoding="utf-8").read(), extensions=["extra","smarty"])}</div>'
+        else:
+            intro = f'<h1 class="section big">{esc(c)}</h1><p class="dek">{esc(COLUMN_DEKS[c])}</p>'
         write(f"category/{slugify(c)}/index.html",
-              page(c, f'<h1 class="section big">{esc(c)}</h1><section class="grid">{grid}</section>', "../../", canonical=f"category/{slugify(c)}/"))
+              page(c, f'{intro}<section class="grid">{grid}</section>', "../../", COLUMN_DEKS[c], canonical=f"category/{slugify(c)}/"))
+    # legacy category pages, now built from tags
+    for t in LEGACY_TAGS:
+        tp = [p for p in posts if p.get("tag") == t]
+        grid = "".join(card(p, "../../") for p in tp) or '<p class="empty">More dispatches soon.</p>'
+        write(f"category/{slugify(t)}/index.html",
+              page(t, f'<h1 class="section big">{esc(t)}</h1><section class="grid">{grid}</section>', "../../", canonical=f"category/{slugify(t)}/"))
 
     # posts
     for p in posts:
@@ -257,7 +292,7 @@ def build():
     write("about/index.html", page("About", about, "../", canonical="about/"))
 
     # sitemap
-    urls = [""] + ["about/"] + [f"category/{slugify(c)}/" for c in CATEGORIES] + [f"posts/{p['slug']}/" for p in posts if not p["is_draft"]]
+    urls = [""] + ["about/"] + [f"category/{slugify(c)}/" for c in CATEGORIES + LEGACY_TAGS] + [f"posts/{p['slug']}/" for p in posts if not p["is_draft"]]
     latest = posts[0]["date"].isoformat() if posts else datetime.date.today().isoformat()
     mods = {f"posts/{p['slug']}/": p["date"].isoformat() for p in posts}
     sm = "".join(f"<url><loc>{SITE['url']}/{u}</loc><lastmod>{mods.get(u, latest)}</lastmod></url>" for u in urls)
