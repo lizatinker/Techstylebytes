@@ -2,7 +2,7 @@
 title: Sneaky Possum: my favourite local bar in Chippendale
 date: 2026-11-30
 category: Bars
-cover: [CHECK: photo]
+cover: images/sneaky-possum-guacamole-wine-bar.jpg
 excerpt: Sneaky Possum is a friendly little dive bar on Abercrombie Street, Chippendale, Sydney: great burgers, poke bowls, a pool table and happy hour until 6.
 venue: Sneaky Possum
 where: Chippendale, Sydney
@@ -15,17 +15,21 @@ address: 86 Abercrombie St, Chippendale NSW 2008
 hours: Bar generally midday to midnight Mon–Sat (check before you go)
 place_type: BarOrPub
 keywords: Sneaky Possum, Sneaky Possum Chippendale, Chippendale bar, Sydney dive bar, best burger Chippendale, Abercrombie Street bar, happy hour Chippendale
-draft: true
+gallery: images/sneaky-possum-bowl-popcorn-chips.jpg | A bowl with tofu and salad next to popcorn and a basket of chips at Sneaky Possum
 ---
 Sneaky Possum is my local. It's my favourite, and I go in all the time.
 
 It's a small local dive bar on Abercrombie Street in Chippendale, with seating at the bar. It's the kind of place where you can just walk in and sit down.
+
+![Sneaky Possum's red shopfront on Abercrombie Street with its "$18 lunch burgs and bowls" sign out front](../../images/sneaky-possum-lunch-sign-abercrombie-street.jpg)
 
 ## The vibe
 
 It's friendly, and the staff are very friendly. It seems to be popular with uni students.
 
 There's a pool table too, although the table's a bit lopsided and some of the balls are missing.
+
+![Looking through Sneaky Possum's painted front window into the warm-lit bar](../../images/sneaky-possum-window-abercrombie-street.jpg)
 
 ## The food
 

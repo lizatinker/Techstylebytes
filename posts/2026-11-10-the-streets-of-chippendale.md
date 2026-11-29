@@ -7,7 +7,7 @@ excerpt: A local's walk through Chippendale, Sydney: Spice Alley on Kensington S
 where: Chippendale, Sydney
 vibe: Laneways, lanterns, heritage brick and big green architecture
 go: Any weekend, and a warm evening for Spice Alley
-keywords: Chippendale Sydney, things to do in Chippendale, Spice Alley Sydney, Kensington Street Chippendale, Chippendale Green, White Rabbit Gallery, The Chippo vegan pub, Cafe Giulia
+keywords: Chippendale Sydney, things to do in Chippendale, Spice Alley Sydney, Kensington Street Chippendale, Chippendale Green, White Rabbit Gallery, The Chippo vegan pub, Cafe Giulia, Sneaky Possum
 ---
 This is my walk through the streets of Chippendale: the corners, laneways and places I think are worth seeing.
 
@@ -82,6 +82,14 @@ Poached eggs on toast (tomato included) and a coffee come in at around $15. Grab
 ![Cafe Giulia's yellow corner shopfront on Abercrombie Street, Chippendale](../../images/cafe-giulia-corner-abercrombie-meagher.jpg)
 
 Read my full review: [Cafe Giulia: my number one breakfast in Chippendale](../cafe-giulia-chippendale/)
+
+## A drink at Sneaky Possum
+
+Further along Abercrombie Street is **Sneaky Possum**, my local. It's a small, friendly dive bar where you can walk in and sit at the bar. The burgers are great, so is the poke bowl, and happy hour runs until 6. It's a bit grungy, but I'm in there all the time.
+
+![Sneaky Possum's red shopfront on Abercrombie Street with its "$18 lunch burgs and bowls" sign out front](../../images/sneaky-possum-lunch-sign-abercrombie-street.jpg)
+
+Read my full review: [Sneaky Possum: my favourite local bar in Chippendale](../sneaky-possum-chippendale/)
 
 ## Keep exploring
 
